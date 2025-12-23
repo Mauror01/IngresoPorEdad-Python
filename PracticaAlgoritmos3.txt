@@ -1,0 +1,38 @@
+------------------------------------------
+
+Problema:
+El usuario quiere saber si puede entrar a una discoteca, según su edad.
+
+------------------------------------------
+
+Algoritmo:
+
+1. Solicitar al usuario que ingrese la edad del cliente.
+2. Verificar si la edad ingresada cumple con el requisito para ingresar a la discoteca
+3. Mostrar al usuario si su cliente puede o no ingresar a la discoteca.
+
+------------------------------------------
+
+pseudocódigo:
+
+# Paso 1: Solicitar al usuario que ingrese la edad del cliente.
+Mostrar mensaje "Por favor ingrese la edad del cliente: "
+Leer el dato ingresado y asignarlo a la variable edad
+
+# Paso 2: Verificar si la edad ingresada cumple con el requisito para ingresar a la discoteca
+Si edad >= 18 entonces
+    asignarle a la variable permitido = True
+Sino 
+    asignarle a la variable permitido = False
+Fin Si
+
+# Paso 3: Mostrar al usuario si su cliente puede o no ingresar a la discoteca.
+Si permitido = True entonces
+    Mostrar mensaje "El cliente puede ingresar a la discoteca."
+Sino
+    Mostrar mensaje "El cliente no puede ingresar a la discoteca, es menor de edad."
+Fin Si
+
+Fin
+
+------------------------------------------
